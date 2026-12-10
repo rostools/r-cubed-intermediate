@@ -36,9 +36,11 @@ contributes:
       execute: project
 
     book:
+      cover-image: "logo.svg"
+      cover-image-alt: "Two origami hats, one blue and one orange."
       navbar:
-        logo: "favicon-white.ico"
-        logo-alt: "Logo of a capitalised R with two curved arrows circling it."
+        logo: "favicon.ico"
+        logo-alt: "Logo of two origami hats, one blue and one orange."
         pinned: true
       search:
         location: navbar
