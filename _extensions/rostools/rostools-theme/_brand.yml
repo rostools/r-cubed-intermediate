@@ -4,6 +4,10 @@ meta:
   link:
     github: https://github.com/rostools
 
+color:
+  palette:
+    code-bg: "#E9ECEFA6"
+
 typography:
   fonts:
     - family: quattrocento sans
@@ -23,6 +27,7 @@ typography:
 defaults:
   bootstrap:
     defaults:
+      navbar-bg: "#f8f9fa"
       mermaid-edge-color: var(--quarto-scss-export-gray-800)
       # Set code background colour variable so all inline code has the same colour
       # including headers with inline code.
@@ -34,6 +39,7 @@ defaults:
         width: 100%;
         height: 425px;
       }
+
       kbd {
         padding: .15rem .15rem;
       }
@@ -44,6 +50,10 @@ defaults:
 
       .navbar {
         border-bottom: var(--quarto-scss-export-gray-300) 1px solid;
+      }
+
+      .navbar-logo {
+          max-height: 42px;
       }
 
       svg {
